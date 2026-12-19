@@ -1,12 +1,17 @@
 # IIEST Shibpur MCP
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Node.js 18+](https://img.shields.io/badge/node-%3E%3D18-brightgreen.svg)](https://nodejs.org)
+[![MCP server](https://img.shields.io/badge/MCP-server-purple.svg)](https://modelcontextprotocol.io)
+[![No API key needed](https://img.shields.io/badge/API%20key-not%20needed-success.svg)](#quick-start-about-2-minutes)
+
 **Ask Claude (or any AI assistant that supports MCP) about IIEST Shibpur and get answers straight from [iiests.ac.in](https://www.iiests.ac.in):** notices, tenders, jobs, admissions, fees, departments, faculty, events and more.
 
-> 💬 "Any new tenders from IIEST this week?"
+> "Any new tenders from IIEST this week?"
 >
-> 💬 "Who teaches in the Computer Science department?"
+> "Who teaches in the Computer Science department?"
 >
-> 💬 "What's the B.Tech fee structure?"
+> "What's the B.Tech fee structure?"
 
 Answers come from the live website, with links to the original pages and PDFs. No API key, no account, free.
 
@@ -104,25 +109,25 @@ If you get the list back, you're done. The first start takes a few seconds (up t
 
 ## Things you can ask
 
-**📢 Notices and tenders**
+**Notices and tenders**
 - What are the latest tenders from IIEST?
 - Show me IIEST job openings posted this year.
 - Any new admission notices from IIEST?
 - List the latest student notices with their PDF links.
 
-**🎓 Admissions, fees and campus**
+**Admissions, fees and campus**
 - What's the fee structure for B.Tech at IIEST?
 - How do UG admissions work at IIEST? Summarise the JoSAA process.
 - Tell me about the hostels at IIEST.
 - How do I get to the IIEST campus from Howrah station?
 
-**🏛️ Departments and faculty**
+**Departments and faculty**
 - List all departments and schools at IIEST.
 - Who are the faculty in Computer Science and Technology?
 - What research areas does the Civil Engineering department work on?
 - Find CST professors who work on machine learning and give me their emails.
 
-**🏆 News, events and research**
+**News, events and research**
 - What events are coming up at IIEST?
 - What have IIEST students achieved recently?
 - Show IIEST's latest placement statistics.
