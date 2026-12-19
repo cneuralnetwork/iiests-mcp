@@ -1,0 +1,37 @@
+{
+  "name": "iiests-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for the IIEST Shibpur website (www.iiests.ac.in): notices, tenders, jobs, news, events, departments, faculty and pages.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cneuralnetwork/iiests-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "iiest",
+    "iiest-shibpur",
+    "claude"
+  ],
+  "type": "module",
+  "bin": {
+    "iiests-mcp": "index.js"
+  },
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.20.0",
+    "zod": "^4.6.7"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ]
+}
