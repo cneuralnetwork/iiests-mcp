@@ -2,9 +2,11 @@
 
 **Ask Claude (or any AI assistant that supports MCP) about IIEST Shibpur and get answers straight from [iiests.ac.in](https://www.iiests.ac.in):** notices, tenders, jobs, admissions, fees, departments, faculty, events and more.
 
-> "Any new tenders from IIEST this week?"
-> "Who teaches in the Computer Science department?"
-> "What's the B.Tech fee structure?"
+> 💬 "Any new tenders from IIEST this week?"
+>
+> 💬 "Who teaches in the Computer Science department?"
+>
+> 💬 "What's the B.Tech fee structure?"
 
 Answers come from the live website, with links to the original pages and PDFs. No API key, no account, free.
 
